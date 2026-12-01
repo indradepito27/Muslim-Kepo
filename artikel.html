@@ -1,0 +1,8 @@
+---
+layout: default
+title: Semua Artikel
+permalink: /artikel/
+---
+<section class="page-hero"><span class="eyebrow">PERPUSTAKAAN MUSLIMKEPO</span><h1>Semua artikel</h1><p>Luangkan waktu sebentar untuk membaca dan menambah ilmu.</p><input id="searchInput" class="search-box" type="search" placeholder="Cari artikel..." oninput="filterArticles()"></section>
+<section class="section"><div class="article-grid" id="articleList">{% for post in site.posts %}<article class="article-card searchable"><a class="card-link" href="{{ post.url | relative_url }}"><div class="card-top"><span class="category-tag">{{ post.categories | first | default: 'Islami' }}</span><span class="card-icon">✦</span></div><h3>{{ post.title }}</h3><p>{{ post.excerpt | strip_html | truncate: 125 }}</p><div class="card-meta">{{ post.date | date: "%d %B %Y" }} <span>Baca →</span></div></a></article>{% endfor %}</div><p id="noResults" class="empty-state" hidden>Tidak ada artikel yang cocok.</p></section>
+<script>function filterArticles(){const q=document.getElementById('searchInput').value.toLowerCase();let n=0;document.querySelectorAll('.searchable').forEach(c=>{const show=c.innerText.toLowerCase().includes(q);c.hidden=!show;if(show)n++});document.getElementById('noResults').hidden=n!==0}</script>

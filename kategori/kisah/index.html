@@ -1,0 +1,8 @@
+---
+layout: default
+title: "Kisah Islami"
+permalink: /kategori/kisah/
+category_filter: "kisah"
+---
+<section class="page-hero"><span class="eyebrow">KATEGORI MUSLIMKEPO</span><h1>Kisah Islami</h1><p>Kisah Nabi, sahabat, dan pelajaran penuh hikmah.</p></section>
+<section class="section"><div class="article-grid">{% assign posts = site.categories[page.category_filter] %}{% for post in posts %}<article class="article-card"><a class="card-link" href="{{ post.url | relative_url }}"><div class="card-top"><span class="category-tag">{{ page.category_filter }}</span><span class="card-icon">✦</span></div><h3>{{ post.title }}</h3><p>{{ post.excerpt | strip_html | truncate: 125 }}</p><div class="card-meta">{{ post.date | date: "%d %B %Y" }} <span>Baca →</span></div></a></article>{% endfor %}</div>{% unless posts.size > 0 %}<div class="empty-state">Belum ada artikel di kategori ini. Nantikan tulisan berikutnya. 🌙</div>{% endunless %}</section>

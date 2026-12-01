@@ -1,0 +1,35 @@
+---
+layout: default
+title: Beranda
+---
+<section class="hero">
+  <div class="hero-copy">
+    <span class="eyebrow">RUANG BELAJAR ISLAM</span>
+    <h1>Rasa ingin tahu,<br><em>jadi jalan</em> menambah ilmu.</h1>
+    <p>Temukan pengetahuan Islam, doa harian, sunnah, adab, dan kisah penuh hikmah. Kita belajar bersama, selangkah demi selangkah.</p>
+    <a class="button" href="#artikel">Jelajahi Artikel <span>→</span></a>
+  </div>
+  <div class="hero-art" aria-label="Ilustrasi bulan sabit dan masjid">
+    <div class="moon"></div><div class="star s1">✦</div><div class="star s2">✧</div><div class="star s3">✦</div>
+    <div class="dome dome-back"></div><div class="dome dome-front"></div><div class="minaret m1"></div><div class="minaret m2"></div>
+    <div class="arch"></div><div class="art-caption">ILMU • IMAN • AMAL</div>
+  </div>
+</section>
+<section class="quick-links" aria-label="Kategori artikel">
+  <a href="{{ '/kategori/doa/' | relative_url }}"><span>🤲</span>Doa & Dzikir</a>
+  <a href="{{ '/kategori/sunnah/' | relative_url }}"><span>🌙</span>Sunnah Rasul</a>
+  <a href="{{ '/kategori/adab/' | relative_url }}"><span>🌿</span>Adab Muslim</a>
+  <a href="{{ '/kategori/kisah/' | relative_url }}"><span>📖</span>Kisah Islami</a>
+  <a href="{{ '/kategori/pengetahuan/' | relative_url }}"><span>💡</span>Pengetahuan</a>
+</section>
+<section class="section" id="artikel">
+  <div class="section-heading"><div><span class="eyebrow">BACA & PELAJARI</span><h2>Artikel terbaru</h2></div><a class="text-link" href="{{ '/artikel/' | relative_url }}">Lihat semua →</a></div>
+  <div class="article-grid">
+    {% for post in site.posts limit:6 %}
+    <article class="article-card"><a href="{{ post.url | relative_url }}" class="card-link"><div class="card-top"><span class="category-tag">{{ post.categories | first | default: 'Islami' }}</span><span class="card-icon">✦</span></div><h3>{{ post.title }}</h3><p>{{ post.excerpt | strip_html | truncate: 125 }}</p><div class="card-meta">{{ post.date | date: "%d %B %Y" }} <span>Baca selengkapnya →</span></div></a></article>
+    {% endfor %}
+  </div>
+  {% if site.posts.size == 0 %}<div class="empty-state">Artikel pertama MuslimKepo akan segera hadir. 🌙</div>{% endif %}
+</section>
+<section class="quote-band"><span>“</span><p>Barang siapa menempuh jalan untuk mencari ilmu, Allah akan mudahkan baginya jalan menuju surga.</p><small>HR. Muslim</small></section>
+<section class="section about-strip"><div><span class="eyebrow">TENTANG KAMI</span><h2>Belajar bareng,<br>bertumbuh bersama.</h2></div><p>MuslimKepo adalah ruang berbagi pengetahuan Islam dengan bahasa yang ringan dan mudah dipahami. Kami ingin terus belajar, memeriksa sumber, lalu mengamalkan ilmu sedikit demi sedikit.</p></section>

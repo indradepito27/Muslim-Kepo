@@ -1,0 +1,9 @@
+title: MuslimKepo
+description: Cari Tahu • Pahami • Amalkan. Belajar Islam dengan cara ringan, menarik, dan berdasarkan sumber yang tepercaya.
+url: "https://USERNAME.github.io"
+baseurl: "/muslimkepo"
+lang: id-ID
+markdown: kramdown
+permalink: /artikel/:categories/:title/
+plugins: []
+exclude: [README.md, Gemfile, Gemfile.lock]

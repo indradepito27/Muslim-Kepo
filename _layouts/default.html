@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ page.description | default: site.description }}">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+<header class="site-header"><a class="brand" href="{{ '/' | relative_url }}"><span class="brand-mark">م</span><span>Muslim<span class="gold">Kepo</span><small>CARI TAHU • PAHAMI • AMALKAN</small></span></a><button class="menu-toggle" aria-label="Buka menu" onclick="document.querySelector('.nav').classList.toggle('open')">☰</button><nav class="nav"><a href="{{ '/' | relative_url }}">Beranda</a><a href="{{ '/artikel/' | relative_url }}">Artikel</a><a href="{{ '/tentang/' | relative_url }}">Tentang</a><a class="nav-cta" href="{{ '/#artikel' | relative_url }}">Mulai membaca</a></nav></header>
+<main>{{ content }}</main>
+<footer class="footer"><div class="footer-brand"><span class="brand-mark">م</span><div><strong>MuslimKepo</strong><p>Cari Tahu • Pahami • Amalkan</p></div></div><p>Belajar Islam, tambah ilmu, perbaiki diri.</p><div class="footer-bottom">© {{ site.time | date: '%Y' }} MuslimKepo. Semoga bermanfaat.</div></footer>
+</body></html>
