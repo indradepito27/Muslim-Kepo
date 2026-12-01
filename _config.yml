@@ -2,7 +2,7 @@
 title: MuslimKepo
 description: Cari Tahu • Pahami • Amalkan. Belajar Islam dengan cara ringan, menarik, dan berdasarkan sumber yang tepercaya.
 url: "https://indradepito27.github.io"
-baseurl: "/muslimkepo"
+baseurl: "/Muslim-Kepo"
 lang: id-ID
 markdown: kramdown
 permalink: /artikel/:categories/:title/
